@@ -1,4 +1,4 @@
-В даном проекте мы будем использовать даный стек технологий и программ:
+В даном проекте мы будем использовать даный стек технологий и программ (названия ссылки, устанавливайте что отсутсвует):
 
 [Windows10](https://www.microsoft.com/en-gb/software-download/windows10)/[Windows11](https://www.microsoft.com/en-gb/software-download/windows11)
 
