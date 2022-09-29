@@ -2,7 +2,7 @@
 
 [Windows10](https://www.microsoft.com/en-gb/software-download/windows10)/[Windows11](https://www.microsoft.com/en-gb/software-download/windows11)
 
-[CentOS Linux 8.5.2111](https://www.centos.org/download/)
+[CentOS Linux 8.5.2111](https://www.centos.org/download/) Уже установлено и будет использоавться как бакенд, 
 
 [.NET 6](https://dotnet.microsoft.com/download/dotnet/6.0)
 
